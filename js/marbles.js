@@ -1,5 +1,5 @@
 // What a marble looks like.  The ordinary marbles are twenty-one kinds of about 2000, drawn as in the web viewer
-// nonlinear-response-marbles (main.js):
+// Marbles (repository marbles, main.js):
 // cat's eyes, tinted clear glass, glass with bubbles, frosted glass, pearl-coated balls, a laser-plated ball, dark blue
 // glass with gold flakes, and milky glass with coloured ribbons.  The shooters are the game's own.  Every marble has a
 // shadow from the sun, the light its glass focuses into that shadow (none for the opaque ones), and a soft contact
